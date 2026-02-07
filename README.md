@@ -1,4 +1,8 @@
 ## Hi there 👋
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/b309ce4f-37b9-4ce0-898d-08a5b008a835/thumbnail" >
+</p>
+
 
 <!--
 **hairsandwichtv/HairSandwichTV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
